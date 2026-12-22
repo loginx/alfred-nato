@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.4](https://github.com/loginx/alfred-nato/compare/v1.0.3...v1.0.4) (2026-12-22)
+
+
+### Build System
+
+* **deps:** bump actions/upload-artifact from 7.0.1 to 7.0.2 ([#15](https://github.com/loginx/alfred-nato/issues/15)) ([7fd1388](https://github.com/loginx/alfred-nato/commit/7fd1388ee624ad0610476ca7c0dea251cde0cd8e))
+* **deps:** bump amannn/action-semantic-pull-request from 6.1.1 to 6.1.4 ([#18](https://github.com/loginx/alfred-nato/issues/18)) ([b7fe11a](https://github.com/loginx/alfred-nato/commit/b7fe11a836f2e6c75ee8c0f9cc2bcc6e9892ed64))
+* **deps:** bump googleapis/release-please-action from 5.0.0 to 5.0.4 ([#20](https://github.com/loginx/alfred-nato/issues/20)) ([58580e7](https://github.com/loginx/alfred-nato/commit/58580e7678e1f0655f0c596e01b9033d0d16145c))
+
 ## [1.0.3](https://github.com/loginx/alfred-nato/compare/v1.0.2...v1.0.3) (2026-09-15)
 
 
